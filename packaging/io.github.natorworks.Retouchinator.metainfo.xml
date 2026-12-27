@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.natorworks.Retouchinator</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>Retouchinator</name>
+  <summary>Photo editor with layers, local AI and astro tools</summary>
+  <summary xml:lang="de">Fotobearbeitung mit Ebenen, lokaler KI und Astro-Werkzeugen</summary>
+  <developer id="io.github.natorworks"><name>Sascha Pape</name></developer>
+  <description>
+    <p>Retouchinator is a non-destructive photo editor: layers, masks, adjustment layers, live filters, RAW development, retouching, HDR, panorama, focus and astro stacking. All AI functions run on your own computer.</p>
+    <p xml:lang="de">Retouchinator ist eine zerstörungsfreie Bildbearbeitung: Ebenen, Masken, Anpassungsebenen, Live-Filter, RAW-Entwicklung, Retusche, HDR, Panorama, Fokus- und Astro-Stacking. Alle KI-Funktionen rechnen auf dem eigenen PC.</p>
+  </description>
+  <launchable type="desktop-id">io.github.natorworks.Retouchinator.desktop</launchable>
+  <url type="homepage">https://github.com/NatorWorks/Retouchinator</url>
+  <url type="bugtracker">https://github.com/NatorWorks/Retouchinator/issues</url>
+  <url type="donation">https://www.paypal.me/saschapape</url>
+  <content_rating type="oars-1.1"/>
+  <releases><release version="1.0.1" date="2026-12-27"/><release version="1.0.0" date="2026-12-26"/></releases>
+  <categories><category>Graphics</category><category>Photography</category></categories>
+</component>

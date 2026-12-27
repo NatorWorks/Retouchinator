@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=Retouchinator
+GenericName=Photo Editor
+GenericName[de]=Bildbearbeitung
+Comment=Layer based photo editor with local AI and astro tools
+Comment[de]=Fotobearbeitung mit Ebenen, lokaler KI und Astro-Werkzeugen
+Exec=retouchinator %F
+Icon=io.github.natorworks.Retouchinator
+Terminal=false
+Categories=Graphics;Photography;2DGraphics;RasterGraphics;
+Keywords=photo;raw;layers;retouch;hdr;panorama;astro;psd;Foto;Ebenen;Retusche;
+MimeType=image/jpeg;image/png;image/tiff;image/webp;image/avif;image/heif;image/jxl;image/gif;image/bmp;image/x-exr;image/vnd.radiance;image/vnd.adobe.photoshop;image/fits;image/x-canon-cr2;image/x-canon-cr3;image/x-nikon-nef;image/x-sony-arw;image/x-fuji-raf;image/x-olympus-orf;image/x-panasonic-rw2;image/x-adobe-dng;image/x-pentax-pef;application/x-retouchinator;
+StartupWMClass=io.github.natorworks.Retouchinator

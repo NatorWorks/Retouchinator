@@ -1,0 +1,15 @@
+lensfunpy==1.18.0
+numpy==2.5.5
+onnxruntime-webgpu==1.27.0
+opencolorio==2.6.0
+opencv-python-headless==5.1.0.95
+OpenEXR==3.5.5
+pillow==13.0.0
+pillow_heif==1.9.0
+pillow-jxl-plugin==1.3.8
+psd-tools==1.29.0
+pypdfium2==5.16.1
+PySide6_Essentials==6.12.1
+rawpy==0.28.0
+tifffile==2026.12.12
+zstandard==0.26.0

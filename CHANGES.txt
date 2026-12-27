@@ -1,0 +1,39 @@
+Retouchinator - Änderungen
+==========================
+
+1.0.1  (27.12.2026)
+Wichtig
+- Behoben: „HSL-Verschiebung“, „Einfärben“ und „Teiltonung“ rechneten falsch (Sättigung und Helligkeit waren vertauscht).
+- Behoben: Bilder wurden manchmal nur teilweise angezeigt. Ein neu geöffnetes Bild konnte Zoom und Position eines zuvor
+  geschlossenen übernehmen. Auch beim Zoomen und Verschieben ist jetzt immer das ganze Bild zu sehen, und beim Ändern der
+  Fenstergröße bleibt es eingepasst. Das Fenster ist nie mehr größer als der Bildschirm (z. B. bei 150 % Skalierung).
+- Schneller: Die Vorschau nutzt alle Prozessorkerne. Verzerrungen und radiale Unschärfe rechnen nur noch den sichtbaren
+  Teil, Bilder mit Farbprofil werden rund neunmal schneller umgerechnet.
+- KI: Entrauschen und Sterne entfernen weiter trainiert.
+
+Neu
+- Neu beleuchten: Lichtquelle im Bild frei verschieben; die KI-Tiefe sorgt für plastisches Licht.
+- Marionettenverformung: Nadeln setzen und das Bild daran ziehen.
+- Vorher/Nachher geteilt mit verschiebbarer Trennlinie (Umschalt+V). „Vorher“ ist jetzt immer der Stand beim Öffnen.
+- Befehlssuche mit Strg+K.
+- Bildfarben anpassen: Das Programm zeigt die Hauptfarben des Bildes, jede lässt sich einzeln ändern.
+- Farbtonkurven für Farbton, Sättigung und Helligkeit.
+- Eingesetzte Ebene an die Umgebung angleichen; Farbstimmung aus einem anderen Bild übernehmen.
+- Filmnegativ umwandeln (Farbe und Schwarzweiß).
+- Ebenen aufräumen: leere Ebenen entfernen, sinnvolle Namen vergeben.
+- OpenRaster (GIMP, Krita) mit Ebenen lesen und schreiben, Krita-Dateien als Gesamtbild öffnen.
+- Stapelverarbeitung ohne Fenster: retouchinator --stapel
+
+Weitere Fehlerbehebungen
+- Behoben: Die Kompositions-Makros (RGB, LRGB, SHO, HOS, HSO, HOO, HaRGB, HaLRGB) brachen mit einem Fehler ab,
+  wenn eine Ebene keinen Filternamen trug.
+- Neu: Diese Makros funktionieren jetzt auch mit einem einzelnen Farbbild; die Kanäle werden daraus abgeleitet.
+- Behoben: KI-Entrauschen, Sterne entfernen, Frequenztrennung und Füllen verlangten eine markierte Pixelebene.
+  Ist eine andere Ebene markiert, nehmen sie jetzt das sichtbare Gesamtbild. Filter werden dann als Live-Filter angelegt.
+- Behoben: Das Fortschrittsfenster ging nach kurzen Aufgaben wieder auf und blieb bei 0 % stehen.
+- Neu: Der KI-Status prüft die Grafikkarte sichtbar und vergleicht ihre Geschwindigkeit mit dem Prozessor.
+- Neu: Oberfläche durchgehend deutsch, auch Standardknöpfe, Farbauswahl und Aufnahmedaten.
+- Behoben: heller Strich neben den Reitern der Paletten.
+
+1.0.0  (26.12.2026)
+- Erste Version für Linux (.deb, .rpm, AppImage) und Windows 10/11 (Setup).
