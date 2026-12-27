@@ -43,5 +43,5 @@ L[0].save(sys.argv[1], sizes=[x.size for x in L], append_images=L[1:])
 P
 cp packaging/windows/app.rc "$S/"; (cd "$S"; x86_64-w64-mingw32-windres app.rc app.o); G="x86_64-w64-mingw32-gcc -O2 -s -static packaging/windows/launcher.c $S/app.o -lshell32"
 $G -mwindows -o "$R/Retouchinator.exe"; $G -mconsole -o "$R/retouchinator-cli.exe"
-makensis -V2 -INPUTCHARSET UTF8 -DSRC="$R" -DICO="$S/app.ico" -DOUT="$PWD/out/Retouchinator-1.0.1-Setup.exe" -DKB=$(du -sk "$R" | cut -f1) packaging/windows/setup.nsi
+makensis -V2 -INPUTCHARSET UTF8 -DSRC="$R" -DICO="$S/app.ico" -DOUT="$PWD/out/Retouchinator-1.0.2-Setup.exe" -DKB=$(du -sk "$R" | cut -f1) packaging/windows/setup.nsi
 echo "$S"; du -sh "$R"; ls -la out/*Setup.exe

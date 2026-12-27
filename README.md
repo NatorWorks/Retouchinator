@@ -26,10 +26,10 @@ Retouchinator bearbeitet Fotos zerstörungsfrei: Anpassungen und Filter liegen a
 
 | System | Datei (unter „Releases“) | Befehl |
 |---|---|---|
-| Linux Mint 21+, Ubuntu 22.04+, Debian 12+ | `retouchinator_1.0.1_amd64.deb` | `sudo apt install ./retouchinator_1.0.1_amd64.deb` |
-| Fedora | `retouchinator-1.0.1-1.x86_64.rpm` | `sudo dnf install ./retouchinator-1.0.1-1.x86_64.rpm` |
-| Windows 10 / 11 (64 Bit) | `Retouchinator-1.0.1-Setup.exe` | doppelklicken |
-| andere Linux-Systeme | `Retouchinator-1.0.1-x86_64.AppImage` | ausführbar machen, starten |
+| Linux Mint 21+, Ubuntu 22.04+, Debian 12+ | `retouchinator_1.0.2_amd64.deb` | `sudo apt install ./retouchinator_1.0.2_amd64.deb` |
+| Fedora | `retouchinator-1.0.2-1.x86_64.rpm` | `sudo dnf install ./retouchinator-1.0.2-1.x86_64.rpm` |
+| Windows 10 / 11 (64 Bit) | `Retouchinator-1.0.2-Setup.exe` | doppelklicken |
+| andere Linux-Systeme | `Retouchinator-1.0.2-x86_64.AppImage` | ausführbar machen, starten |
 
 Der Windows-Installer ist nicht signiert. Zeigt Windows „Der Computer wurde durch Windows geschützt“, hilft „Weitere Informationen“ → „Trotzdem ausführen“.
 
@@ -77,10 +77,10 @@ Retouchinator edits photos non-destructively: adjustments and filters are layers
 ### Installation
 | System | File (see "Releases") | Command |
 |---|---|---|
-| Linux Mint 21+, Ubuntu 22.04+, Debian 12+ | `retouchinator_1.0.1_amd64.deb` | `sudo apt install ./retouchinator_1.0.1_amd64.deb` |
-| Fedora | `retouchinator-1.0.1-1.x86_64.rpm` | `sudo dnf install ./retouchinator-1.0.1-1.x86_64.rpm` |
-| Windows 10 / 11 (64 bit) | `Retouchinator-1.0.1-Setup.exe` | double click |
-| other Linux systems | `Retouchinator-1.0.1-x86_64.AppImage` | make executable, run |
+| Linux Mint 21+, Ubuntu 22.04+, Debian 12+ | `retouchinator_1.0.2_amd64.deb` | `sudo apt install ./retouchinator_1.0.2_amd64.deb` |
+| Fedora | `retouchinator-1.0.2-1.x86_64.rpm` | `sudo dnf install ./retouchinator-1.0.2-1.x86_64.rpm` |
+| Windows 10 / 11 (64 bit) | `Retouchinator-1.0.2-Setup.exe` | double click |
+| other Linux systems | `Retouchinator-1.0.2-x86_64.AppImage` | make executable, run |
 
 The Windows installer is not signed. If Windows shows "Windows protected your PC", choose "More info" → "Run anyway".
 

@@ -62,6 +62,8 @@ class Main(QMainWindow):
         for n, os_ in c.items(): m = QMenu(T(n), par); [m.addAction(T(o.label), lambda k=k: s.guard(lambda: s.add_live(k))) for k, o in os_]; r.append(m)
         return r
     def build_menus(s):
+        # Symbol und Name links neben dem Menü
+        w = QWidget(s.menuBar()); w.setObjectName("appname"); h = QHBoxLayout(w); h.setContentsMargins(8, 0, 8, 0); h.setSpacing(7); i = QLabel(); i.setPixmap(QIcon(os.path.join(color.DATA, "retouchinator.svg")).pixmap(QSize(20, 20), s.devicePixelRatioF())); h.addWidget(i); h.addWidget(QLabel(APP)); s.menuBar().setCornerWidget(w, Qt.TopLeftCorner)
         B = s.menuBar(); M = lambda t: B.addMenu(T(t)); C = lambda *a, **k: (lambda: s.cmd(*a, **k)); A = s.act
         f = M("&Datei|&File"); A(f, "new", "Neu …|New …", s.new, "Ctrl+N", False); A(f, "open", "Öffnen …|Open …", s.open, "Ctrl+O", False); s.rm = f.addMenu(T("Zuletzt geöffnet|Open recent")); s.rm.aboutToShow.connect(s.recent); A(f, "aslayers", "Als Ebenen laden …|Load as layers …", s.as_layers, "", False); A(f, "clip", "Neu aus Zwischenablage|New from clipboard", s.from_clip, "Ctrl+Alt+Shift+N", False); f.addSeparator()
         A(f, "save", "Speichern|Save", s.save, "Ctrl+S"); A(f, "saveas", "Speichern unter …|Save as …", lambda: s.save(True), "Ctrl+Shift+S"); A(f, "export", "Exportieren …|Export …", s.export, "Ctrl+Alt+Shift+S"); A(f, "slices", "Bereiche exportieren …|Export slices …", lambda: s.export(True)); f.addSeparator()
@@ -473,4 +475,4 @@ def run(argv):
     QCoreApplication.setApplicationName("retouchinator"); QGuiApplication.setDesktopFileName("io.github.natorworks.Retouchinator"); app = QApplication(argv[:1]); theme.apply(app); cfg = os.path.join(QStandardPaths.writableLocation(QStandardPaths.GenericDataLocation), "Retouchinator"); q = QSettings(os.path.join(cfg, "settings.ini"), QSettings.IniFormat); base.set_lang(q.value("lang") or ("de" if QLocale.system().language() == QLocale.German else "en")); tr = QTranslator(app)
     if base.LANG == "de": QLocale.setDefault(QLocale(QLocale.German, QLocale.Germany)); (app.installTranslator(tr) if tr.load(os.path.join(color.DATA, "qtbase_de.qm")) else None)
     ic = os.path.join(color.DATA, "retouchinator.svg"); app.setWindowIcon(QIcon(ic)); w = Main()
-    sys.excepthook = lambda t, v, b: (traceback.print_exception(t, v, b), w.error(v)); theme.on_screen(w); (w.show() if w.st.value("state") else w.showMaximized()); [QTimer.singleShot(t, lambda: theme.on_screen(w)) for t in (0, 150)]; QTimer.singleShot(200, lambda: (w.recover(), w.load([os.path.abspath(a) for a in argv[1:] if not a.startswith("-")]))); return app.exec()
+    sys.excepthook = lambda t, v, b: (traceback.print_exception(t, v, b), w.error(v)); theme.on_screen(w); w.showMaximized(); [QTimer.singleShot(t, lambda: theme.on_screen(w)) for t in (0, 150)]; QTimer.singleShot(200, lambda: (w.recover(), w.load([os.path.abspath(a) for a in argv[1:] if not a.startswith("-")]))); return app.exec()

@@ -1,1 +1,1 @@
-APP="Retouchinator"; VERSION="1.0.1"; AUTHOR="Sascha Pape"
+APP="Retouchinator"; VERSION="1.0.2"; AUTHOR="Sascha Pape"

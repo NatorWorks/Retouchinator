@@ -16,6 +16,6 @@
   <url type="bugtracker">https://github.com/NatorWorks/Retouchinator/issues</url>
   <url type="donation">https://www.paypal.me/saschapape</url>
   <content_rating type="oars-1.1"/>
-  <releases><release version="1.0.1" date="2026-12-27"/><release version="1.0.0" date="2026-12-26"/></releases>
+  <releases><release version="1.0.2" date="2026-12-27"/><release version="1.0.1" date="2026-12-27"/><release version="1.0.0" date="2026-12-26"/></releases>
   <categories><category>Graphics</category><category>Photography</category></categories>
 </component>

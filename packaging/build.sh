@@ -46,6 +46,7 @@ C
 for c in "update-desktop-database -q" "update-mime-database /usr/share/mime" "gtk-update-icon-cache -qtf /usr/share/icons/hicolor"; do command -v ${c%% *} >/dev/null 2>&1 && $c || true; done
 exit 0
 C
+  sed -i '1r packaging/schreibtisch.sh' $R/DEBIAN/postinst  # Symbol auf dem Schreibtisch
   cp $R/DEBIAN/postinst $R/DEBIAN/postrm; chmod 755 $R/DEBIAN/post*
   dpkg-deb --root-owner-group -Zzstd -z9 --build $R out/retouchinator_${V}_amd64.deb; rm -rf $R/DEBIAN
 fi
@@ -83,6 +84,7 @@ update-desktop-database -q >/dev/null 2>&1 || :
 /usr/share/icons/hicolor/*/apps/$ID.*
 /usr/share/doc/retouchinator
 C
+  sed -i -e '/^%post$/r packaging/schreibtisch.sh' -e '/^%postun$/r packaging/schreibtisch.sh' build/r.spec  # Symbol auf dem Schreibtisch
   rpmbuild -bb --quiet --define "_topdir $PWD/build/rpm" --define "_rpmdir $PWD/out" --target x86_64 build/r.spec; mv out/x86_64/*.rpm out/retouchinator-$V-1.x86_64.rpm; rmdir out/x86_64
 fi
 if [[ $W == *appimage* ]]; then

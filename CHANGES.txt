@@ -1,6 +1,11 @@
 Retouchinator - Änderungen
 ==========================
 
+1.0.2  (27.12.2026)
+- Oben links im Fenster stehen jetzt das Programmsymbol und der Name.
+- Das Fenster startet jetzt maximiert.
+- Bei der Installation entsteht eine Verknüpfung auf dem Schreibtisch.
+
 1.0.1  (27.12.2026)
 Wichtig
 - Behoben: „HSL-Verschiebung“, „Einfärben“ und „Teiltonung“ rechneten falsch (Sättigung und Helligkeit waren vertauscht).
